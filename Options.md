@@ -1,4 +1,3 @@
-# Options
 Options may be passed when creating ``JToml`` instances
 using the ``#jToml(JTomlOptions)`` static factory method.
 For example:

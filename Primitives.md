@@ -1,4 +1,3 @@
-# Primitives
 A ``TomlPrimitive`` is defined as a scalar TOML value;
 any value that is **not** an array or table.
 - [String](https://toml.io/en/v1.0.0#string)

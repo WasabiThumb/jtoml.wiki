@@ -1,4 +1,3 @@
-# Documents
 A ``TomlDocument`` is defined as the top-level [table](Tables-and-Keys) in a
 TOML file. It additionally stores
 [round-tripping metadata](https://github.com/WasabiThumb/jtoml/blob/master/internals/src/main/java/io/github/wasabithumb/jtoml/document/TomlDocumentImpl.java#L18)

@@ -1,4 +1,3 @@
-# Values
 The ``TomlValue`` interface is the supertype for all TOML
 data structures. That is to say
 [primitives](Primitives),

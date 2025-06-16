@@ -1,4 +1,3 @@
-# Home
 Welcome to the [JToml](https://github.com/WasabiThumb/jtoml) Wiki! This is a textual resource
 detailing how to use all of JToml's features.
 For a more technical resource, see the [Javadocs](https://javadoc.io/doc/io.github.wasabithumb/jtoml-api).

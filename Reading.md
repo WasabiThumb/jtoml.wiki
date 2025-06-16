@@ -1,4 +1,3 @@
-# Reading
 The ``JToml`` interface exposes 3 primary reading
 methods for [strings](#strings),
 [streams](#streams) and [readers](#readers) respectively. Some convenience overloads are also provided.

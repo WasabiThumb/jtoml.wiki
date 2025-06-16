@@ -1,4 +1,3 @@
-# Tables and Keys
 ## Tables
 The ``TomlTable`` interface is a representation of a TOML
 [table](https://toml.io/en/v1.0.0#table) or
