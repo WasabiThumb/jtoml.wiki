@@ -3,7 +3,7 @@ The ``JToml`` interface exposes 3 primary reading
 methods for [strings](#strings),
 [streams](#streams) and [readers](#readers) respectively. Some convenience overloads are also provided.
 
-See [Documents](Values/Documents.md) for a full overview of the
+See [Documents](Documents) for a full overview of the
 ``TomlDocument`` API.
 
 ---

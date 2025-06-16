@@ -1,10 +1,10 @@
 # Values
 The ``TomlValue`` interface is the supertype for all TOML
 data structures. That is to say
-[primitives](Values/Primitives.md),
-[arrays](Values/Arrays.md),
-[tables](Values/Tables-and-Keys.md) and
-[documents](Values/Documents.md).
+[primitives](Primitives),
+[arrays](Arrays),
+[tables](Tables-and-Keys) and
+[documents](Documents).
 This page details the shared API between each
 of these types. For more details about a specific type,
 refer to its dedicated page.
@@ -36,4 +36,4 @@ if (value instanceof TomlPrimitive) {
 ## Comments
 All ``TomlValue``s have a ``#comments()`` method which
 provides a mutable ``Comments`` object. For more information,
-see [Comments](Comments.md).
+see [Comments](Comments).

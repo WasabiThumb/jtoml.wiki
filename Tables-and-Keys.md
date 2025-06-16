@@ -4,7 +4,7 @@ The ``TomlTable`` interface is a representation of a TOML
 [table](https://toml.io/en/v1.0.0#table) or
 [inline table](https://toml.io/en/v1.0.0#inline-table).
 The canonical implementation is a tree-backed
-[``TomlKey``](#keys) to [``TomlValue``](../Values.md) map.
+[``TomlKey``](#keys) to [``TomlValue``](Values) map.
 This means that entries are sorted depth-first lexicographically.
 A new mutable table can be created through ``TomlTable#create()``.
 

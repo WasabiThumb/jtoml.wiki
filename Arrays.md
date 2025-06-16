@@ -1,7 +1,7 @@
 # Arrays
 The ``TomlArray`` interface is a representation of a TOML
 [array](https://toml.io/en/v1.0.0#array), which is a random access sequential
-collection of TOML [values](../Values.md). The canonical ``TomlArray`` implementation is
+collection of TOML [values](Values). The canonical ``TomlArray`` implementation is
 analogous to an ``ArrayList<TomlValue>``. A new mutable array can be created through
 ``TomlArray#create()``.
 

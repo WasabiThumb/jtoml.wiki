@@ -3,7 +3,7 @@ The ``JToml`` interface exposes 3 primary writing
 methods for [strings](#strings),
 [streams](#streams) and [writers](#writers) respectively. Some convenience overloads are also provided.
 
-See [Tables and Keys](Values/Tables-and-Keys.md) for a full overview of the
+See [Tables and Keys](Tables-and-Keys) for a full overview of the
 ``TomlTable`` API.
 
 ---

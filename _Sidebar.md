@@ -1,15 +1,15 @@
 JToml Docs
 ----------
-##### 🏠 [Home](Home.md)
+##### 🏠 [Home](Home)
 ##### 📖 Basic Usage
-- [Reading](Reading.md)
-- [Writing](Writing.md)
-- [Options](Options.md)
-- [Values](Values.md)
-  - [Primitives](Values/Primitives.md)
-  - [Arrays](Values/Arrays.md)
-  - [Tables and Keys](Values/Tables-and-Keys.md)
-  - [Documents](Values/Documents.md)
+- [Reading](Reading)
+- [Writing](Writing)
+- [Options](Options)
+- [Values](Values)
+  - [Primitives](Primitives)
+  - [Arrays](Arrays)
+  - [Tables and Keys](Tables-and-Keys)
+  - [Documents](Documents)
 ##### ↔️ Serialization
 - Serialization API 🚧
 - Serializers 🚧
