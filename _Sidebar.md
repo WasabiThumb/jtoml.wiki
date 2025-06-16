@@ -18,6 +18,5 @@ JToml Docs
   - [Reflection](Reflect-Serializer)
 ##### 🎲 Misc
 - [Comments](Comments)
-- Configurate Integration 🚧
-- Kotlin Integration 🚧
-
+- [Configurate Integration](Configurate-Integration)
+- [Kotlin Integration](Kotlin-Integration)
