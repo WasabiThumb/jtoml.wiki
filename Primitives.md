@@ -116,7 +116,4 @@ Local Time.
 however they are not entirely faithful to the TOML
 specification. For instance, Java allows years outside
 of the range 0 - 9999, which TOML does not permit. In this
-case, an error is thrown. Java also supports up to
-nanosecond precision on time types,
-however the TOML specification only requires millisecond
-precision. In this case, stable truncation occurs.
+case, an error is thrown.
