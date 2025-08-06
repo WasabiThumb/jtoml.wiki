@@ -83,3 +83,16 @@ record Data(
     double[] floats
 ) { }
 ```
+
+---
+
+## Custom Keys
+By default, the TOML key each field or record component is serialized to/from is inferred from the name
+of the field. However, you may wish to choose a different name. This is especially the case where
+Java and TOML's naming conventions differ. For example:
+```java
+record InfoHolder(
+    @Key("some-info")
+    String someInfo
+) { }
+```
