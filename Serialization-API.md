@@ -10,10 +10,10 @@ appropriate.
 JToml toml = JToml.jToml();
 
 // Identical to #writeToString()
-String string = toml.serialize(String.class, table);
+String string = toml.fromToml(String.class, table);
 
 // Requires jtoml-serializer-gson
-JsonObject json = toml.serialize(JsonObject.class, table);
+JsonObject json = toml.fromToml(JsonObject.class, table);
 ```
 
 ## Deserialization
@@ -21,8 +21,8 @@ JsonObject json = toml.serialize(JsonObject.class, table);
 JToml toml = JToml.jToml();
 
 // Identical to #readFromString()
-TomlTable table1 = toml.deserialize(String.class, string);
+TomlTable table1 = toml.toToml(String.class, string);
 
 // Requires jtoml-serializer-gson
-TomlTable table2 = toml.deserialize(JsonObject.class, json);
+TomlTable table2 = toml.toToml(JsonObject.class, json);
 ```

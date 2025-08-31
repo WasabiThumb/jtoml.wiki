@@ -26,8 +26,8 @@ goodbye = "space"
 JToml toml = JToml.jToml();
 
 // Convert TOML to JSON
-JsonObject object = toml.serialize(JsonObject.class, table);
+JsonObject object = toml.fromToml(JsonObject.class, table);
 
 // Convert JSON to TOML
-TomlTable table = toml.deserialize(JsonObject.class, object);
+TomlTable table = toml.toToml(JsonObject.class, object);
 ```

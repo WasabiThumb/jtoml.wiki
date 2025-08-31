@@ -9,9 +9,9 @@ JToml toml = JToml.jToml();
 
 // identical
 text = toml.writeToString(table);
-text = toml.serialize(String.class, table);
+text = toml.fromToml(String.class, table);
 
 // identical
 table = toml.readFromString(text);
-table = toml.deserialize(String.class, text);
+table = toml.toToml(String.class, text);
 ```

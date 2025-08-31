@@ -2,10 +2,6 @@ The ``ReflectTomlSerializer`` is included in the ``jtoml-serializer-reflect`` ar
 and uses [reflection](https://www.oracle.com/technical-resources/articles/java/javareflection.html)
 to convert tables to/from user-defined Java types.
 
-**Due to the design of the [Serializer API](Serialization-API), the terms ``serialize``
-and ``deserialize`` are swapped relative to the common convention in this case.
-It is helpful to think of "serialization" as the ``TomlTable => ?`` process, and "deserialization" as the ``? => TomlTable`` process.**
-
 ---
 
 ## POJOs
@@ -27,20 +23,20 @@ class Data implements TomlSerializable {
 ```java
 JToml toml = JToml.jToml();
 
-// Serialization
+// Deserialization
 TomlTable table = toml.readFromString("""
     text = 'hello world!'
     number = 42
     floats = [ 3.14159, 2.71828 ]
 """);
-Data data = toml.serialize(Data.class, table);
+Data data = toml.fromToml(Data.class, table);
 
-// Deserialization
+// Serialization
 Data data = new Data();
 data.text = "hello world!";
 data.number = 42;
 data.floats = new double[] { 3.14159, 2.71828 };
-TomlTable table = toml.deserialize(Data.class, data);
+TomlTable table = toml.toToml(Data.class, data);
 ```
 
 ## Records (Java 14+)
