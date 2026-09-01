@@ -6,6 +6,7 @@ This is a non-comprehensive list of projects using JToml. Contributors are free 
 | Name | Description | Stars |
 |:-:|:-:|:-:|
 | [airlift](https://github.com/airlift/airlift) | Airlift framework for building REST services | ![Stars](https://img.shields.io/github/stars/airlift/airlift?style=plastic&label=%20) |
+| [DazzleConf](https://github.com/A248/DazzleConf) | A sleek, usable, and fully-featured configuration library | ![Stars](https://img.shields.io/github/stars/A248/DazzleConf?style=plastic&label=%20) |
 | [resource-factory](https://github.com/jpenilla/resource-factory) | Gradle plugin for generating resources at build time | ![Stars](https://img.shields.io/github/stars/jpenilla/resource-factory?style=plastic&label=%20) |
 | [jean](https://github.com/iwakura-enterprises/jean) | A first-class configuration Java library built to provide a simple and effective way to manage application configuration | ![Stars](https://img.shields.io/github/stars/iwakura-enterprises/jean?style=plastic&label=%20) |
 
