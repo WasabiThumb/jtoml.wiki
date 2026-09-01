@@ -20,3 +20,4 @@ JToml Docs
 - [Comments](Comments)
 - [Configurate Integration](Configurate-Integration)
 - [Kotlin Integration](Kotlin-Integration)
+- [Community Showcase](Community-Showcase)
